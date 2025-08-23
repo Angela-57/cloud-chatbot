@@ -1,0 +1,5 @@
+fastapi
+uvicorn
+pydantic
+requests
+ibm-watsonx-ai
